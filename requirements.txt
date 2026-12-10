@@ -1,9 +1,4 @@
---extra-index-url https://download.pytorch.org/whl/cpu
-streamlit>=1.50
-anthropic>=0.40
-requests
-pillow
-torch
-torchvision
-transformers>=5.2
-accelerate
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+requests>=2.31
